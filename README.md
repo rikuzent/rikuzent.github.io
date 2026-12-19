@@ -1,1 +1,0 @@
-# rikuzent.github.io
